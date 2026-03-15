@@ -18,7 +18,6 @@ void setup()
 
   ioExpander.init();
   rs485.init();
-  // digitalWrite(RE_DE, LOW); // 受信モード
 }
 
 void loop()

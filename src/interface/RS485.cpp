@@ -20,6 +20,7 @@ void RS485::init()
   // for Arduino Nano
   Serial2.begin(9600); // RX(RO), TX(DI)
   pinMode(PinConfig::RS485_RE_DE_PIN, OUTPUT);
+  digitalWrite(PinConfig::RS485_RE_DE_PIN, LOW); // 受信モード
 }
 
 // メッセージを送信する
